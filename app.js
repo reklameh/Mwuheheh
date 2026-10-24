@@ -1,4 +1,5 @@
-const myName = 'Rizky';
+const myName = 'Panpan';
 const favoriteFood = 'Indomie goreng';
+const text = 'Hello, my name is ' + myName + ' and my favorite food is ' + favoriteFood + '.';
 
-console.log("Perkenalkan nama saya " + myName + " dan makanan favorite saya " + favoriteFood + ".");
+console.log(text);

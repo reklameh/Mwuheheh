@@ -1,4 +1,4 @@
-const myName = 'Panjul';
+const myName = 'Rizky';
 const favoriteFood = 'Indomie goreng';
 
 console.log("Perkenalkan nama saya " + myName + " dan makanan favorite saya " + favoriteFood + ".");

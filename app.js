@@ -1,5 +1,9 @@
-const myName = 'Panpan';
-const favoriteFood = 'Indomie goreng';
-const text = 'Hello, my name is ' + myName + ' and my favorite food is ' + favoriteFood + '.';
+const makanan = [
+  'Rendang',
+  'Indomie',
+  'Sate',
+  'Tempura',
+];
 
+text = "Makanan favorit ke dua saya adalah " + makanan[1] + "." ;
 console.log(text);

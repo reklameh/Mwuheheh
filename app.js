@@ -1,9 +1,11 @@
-const makanan = [
-  'Rendang',
-  'Indomie',
-  'Sate',
-  'Tempura',
-];
+for (i = 1; i <= 30; i++) {
+    if (i % 3 === 0) {
+      continue;
+    } 
+    
+    if (i === 25) {
+      break;
+    }
 
-text = "Makanan favorit ke dua saya adalah " + makanan[1] + "." ;
-console.log(text);
+  console.log(i);
+}

@@ -2,10 +2,14 @@
 using namespace std;
 
 int main() {
-    cout << "Hello, World!" << endl;
-    cout << "Buat ngeprint doang payah kali bah" << endl;
-    cout << "Halo, jan dijudge vangke" << endl;
-    cout << "Salken, namaku Panjul (serah sih mo manggil apa...)" << endl;
-    cout << "Idk.";
+    string nama;
+    int umur;
+
+    cout << "Siapa nama anda?" << endl;
+    cin >> nama;
+    cout << "berapa umur anda?" << endl;
+    cin >> umur;
+
+    cout << "Halo," << nama << ". Umur kamu " << umur;
     return 0;
-} 
+}

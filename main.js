@@ -1,8 +1,11 @@
 let makananFavorit = [
-    
+    'Rendang ', 
+    'Nasi Goreng ',
+    'Indomie ',
+    'Mienas',
+    'Mie Ayam'
 ]
 
-makananFavorit[0] = 'Rendang'
-makananFavorit[1] = 'Indomie'
-
-alert(makananFavorit)
+for (i = 2; i < makananFavorit.length; i++) {
+    console.log(makananFavorit[i])
+}

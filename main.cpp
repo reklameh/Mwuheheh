@@ -2,14 +2,22 @@
 using namespace std;
 
 int main() {
-    string nama;
-    int umur;
+    string nama_barang;
+    int harga_barang;
+    int jumlah_barang;
 
-    cout << "Siapa nama anda?" << endl;
-    cin >> nama;
-    cout << "berapa umur anda?" << endl;
-    cin >> umur;
+    cout << "Masukkan nama barang: ";
+    cin >> nama_barang;
 
-    cout << "Halo," << nama << ". Umur kamu " << umur;
+    cout << "Masukkan harga barang: ";
+    cin >> harga_barang;
+
+    cout << "Masukkan jumlah barang: ";
+    cin >> jumlah_barang;
+
+    int total_harga = harga_barang * jumlah_barang;
+
+    cout << "Total: " << total_harga;
+
     return 0;
 }

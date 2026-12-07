@@ -15,9 +15,23 @@ int main() {
     cout << "Masukkan jumlah barang: ";
     cin >> jumlah_barang;
 
-    int total_harga = harga_barang * jumlah_barang;
+    int subtotal = harga_barang * jumlah_barang;
 
-    cout << "Total: " << total_harga;
+    cout << "Subtotal: " << subtotal << endl;
+ 
+    double diskon;
+
+    if (subtotal >= 50000) {
+         diskon = 10.0/100;
+    }
+    else {
+         diskon = 5.0/100;
+    }
+
+    double potongan = subtotal * diskon;
+    double total = subtotal - potongan;
+
+    cout << "Total harga: " << total;
 
     return 0;
 }

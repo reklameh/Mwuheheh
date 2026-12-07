@@ -63,7 +63,7 @@ while running:
         buying = int(input("What're ya buyin'? "))
        
         if buying == 1:
-             player["gold"]-= shop["Bow"]
+             player["gold"] -= shop["Bow"]
              if player["gold"] >= shop["Bow"]:
                  print(inventory.append("Bow"))
                  print("You've bought a Bow")
@@ -72,7 +72,7 @@ while running:
                
 
         elif buying == 2:
-            player["gold"]-= shop["Iron Armor"]
+            player["gold"] -= shop["Iron Armor"]
             if player["gold"] >= shop["Iron Armor"]:
                 print(inventory.append("Iron Armor"))
                 print("You've bought an Iron armor")
